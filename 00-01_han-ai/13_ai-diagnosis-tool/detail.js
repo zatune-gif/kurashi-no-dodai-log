@@ -418,7 +418,7 @@ function renderQuestion() {
   } else if (q.type === 'text') {
     const val = state.answers[state.currentIndex]?.value || '';
     DOM.optionsWrap.innerHTML =
-      `<input type="text" class="text-input" id="text-input" placeholder="${escapeHtml(q.placeholder)}" value="${escapeHtml(val)}">
+      `<input type="text" class="text-input" id="text-input" aria-labelledby="question-text" placeholder="${escapeHtml(q.placeholder)}" value="${escapeHtml(val)}">
        <p class="text-hint">※ 入力は任意です。空欄のまま次へ進めます。</p>`;
     $('text-input').addEventListener('input', e => {
       state.answers[state.currentIndex] = { value: e.target.value };
@@ -606,6 +606,7 @@ async function showResults() {
   if (_pageMode === 'estimate') {
     const btnCta = $('btn-cta');
     btnCta.textContent = '見積プランを確認する →';
+    btnCta.classList.replace('btn-contact', 'btn-primary'); // 次の画面へ進むボタンはティール
     btnCta.removeAttribute('href');
     btnCta.onclick = e => {
       e.preventDefault();

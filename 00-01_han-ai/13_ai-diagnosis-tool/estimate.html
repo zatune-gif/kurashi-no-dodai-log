@@ -24,16 +24,16 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="nav-header-footer.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="detail.css">
 </head>
-<body>
+<body class="form-page">
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="https://zatuneya.com/" class="site-logo" aria-label="ざつね屋 トップページ"><span class="site-logo__pre">地域企業の小さな業務変革屋</span><span class="site-logo__name">ざつね屋</span></a>
+    <a href="https://zatuneya.com/" class="site-logo site-brand" aria-label="業務改善のざつね屋 トップページ"><span class="site-brand__pre">業務改善の</span><span class="site-brand__name">ざつね屋</span></a>
     <nav class="site-nav" id="site-nav" aria-label="グローバルナビゲーション">
       <ul class="site-nav__list">
         <li class="site-nav__item site-nav__item--dropdown">
@@ -43,9 +43,12 @@
           <ul class="site-nav__dropdown">
             <li><a href="https://zatuneya.com/service-management.html" class="site-nav__dropdown-link">業務の見直し支援</a></li>
             <li><a href="https://zatuneya.com/service-order.html" class="site-nav__dropdown-link">個別実装</a></li>
+            <li><a href="https://zatuneya.com/prices.html" class="site-nav__dropdown-link">料金案内</a></li>
           </ul>
         </li>
-        <li class="site-nav__item"><a href="https://zatuneya.com/works.html" class="site-nav__link">実績</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/works.html" class="site-nav__link">開発実績</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/voices.html" class="site-nav__link">お客様の声</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/news.html" class="site-nav__link">お知らせ</a></li>
         <li class="site-nav__item"><a href="https://zatuneya.com/profile.html" class="site-nav__link">代表について</a></li>
       </ul>
       <a href="https://zatuneya.com/contact.html" class="site-nav__cta">お問い合わせ</a>
@@ -58,21 +61,27 @@
   </div>
 </header>
 
+<main>
+
   <div class="container">
 
-    <div class="welcome-hero">
-      <div class="welcome-icon"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 6.5h8v3H8z"/><path d="M8.5 13h1M11.5 13h1M14.5 13h1M8.5 16h1M11.5 16h1M14.5 16h1M8.5 19h1M11.5 19h4"/></svg></div>
-      <h1>見積請求</h1>
-      <p class="welcome-sub">
-        詳細診断（約7分）の結果をもとに<br>
-        最適なプランの見積書を無料でご用意します。
-      </p>
+    <section class="sub-hero">
+<div class="sub-hero__inner">
+<nav class="breadcrumb" aria-label="パンくずリスト">
+<a href="https://zatuneya.com/">トップ</a><span class="breadcrumb-sep">›</span>
+<span>見積請求</span>
+</nav>
+<h1 class="sub-hero__title">見積請求</h1>
+<p class="sub-hero__lead welcome-sub">詳細診断（約7分）の結果をもとに<br>
+        最適なプランの見積書を無料でご用意します。</p>
+<span class="rule-accent" aria-hidden="true"></span>
       <div class="welcome-meta">
         <span><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 3.5h6v2.6H9z"/><path d="M8.5 10.5h7"/><path d="M8.5 14h7"/><path d="M8.5 17.5h4"/></svg>詳細診断23問</span>
         <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>約7分</span>
         <span><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4"/><path d="M9 12.5h6"/><path d="M9 16h6"/></svg>見積書無料</span>
       </div>
-    </div>
+</div>
+</section>
 
     <div class="section-card info-form">
       <div class="section-header header-primary">
@@ -106,18 +115,21 @@
 
   </div>
 
+</main>
+
 <footer class="site-footer">
   <div class="site-footer__inner">
     <div class="site-footer__brand">
-      <a href="https://zatuneya.com/" class="site-footer__logo" aria-label="ざつね屋 トップページ">ざつね屋</a>
+      <a href="https://zatuneya.com/" class="site-footer__logo"><span>業務改善の</span><span class="site-footer__logo-name">ざつね屋</span></a>
       <p class="site-footer__tagline">地域企業の小さな業務変革を、広島県府中市から。</p>
     </div>
-    <nav class="site-footer__sitemap" aria-label="フッターサイトマップ">
+    <nav class="site-footer__sitemap" aria-label="サイトマップ">
       <div class="site-footer__col">
         <span class="site-footer__col-title">サービス</span>
         <ul>
           <li><a href="https://zatuneya.com/service-management.html">業務の見直し支援</a></li>
           <li><a href="https://zatuneya.com/service-order.html">個別実装</a></li>
+          <li><a href="https://zatuneya.com/prices.html">料金案内</a></li>
         </ul>
       </div>
       <div class="site-footer__col">
@@ -130,6 +142,8 @@
         <span class="site-footer__col-title">ざつね屋について</span>
         <ul>
           <li><a href="https://zatuneya.com/works.html">開発実績</a></li>
+          <li><a href="https://zatuneya.com/voices.html">お客様の声</a></li>
+          <li><a href="https://zatuneya.com/news.html">お知らせ</a></li>
           <li><a href="https://zatuneya.com/profile.html">代表について</a></li>
           <li><a href="https://zatuneya.com/faq.html">よくある質問</a></li>
           <li><a href="https://zatuneya.com/contact.html">相談・お見積もり</a></li>
@@ -149,54 +163,6 @@
 
   <script src="utils.js"></script>
   <script src="estimate.js"></script>
-  <script>
-/* ざつね屋 グローバルナビ制御 */
-(function(){
-  'use strict';
-  var hamburger=document.getElementById('nav-hamburger');
-  var siteNav=document.getElementById('site-nav');
-  if(hamburger&&siteNav){
-    hamburger.addEventListener('click',function(){
-      var isOpen=hamburger.getAttribute('aria-expanded')==='true';
-      hamburger.setAttribute('aria-expanded',String(!isOpen));
-      siteNav.classList.toggle('is-open',!isOpen);
-    });
-  }
-  document.querySelectorAll('.site-nav__dropdown-trigger').forEach(function(trigger){
-    trigger.addEventListener('click',function(e){
-      e.stopPropagation();
-      var isOpen=trigger.getAttribute('aria-expanded')==='true';
-      document.querySelectorAll('.site-nav__item--dropdown.is-open').forEach(function(el){
-        el.classList.remove('is-open');
-        el.querySelector('.site-nav__dropdown-trigger').setAttribute('aria-expanded','false');
-      });
-      if(!isOpen){
-        trigger.setAttribute('aria-expanded','true');
-        var parent=trigger.closest('.site-nav__item--dropdown');
-        if(parent)parent.classList.add('is-open');
-      }
-    });
-  });
-  document.addEventListener('click',function(e){
-    if(hamburger&&siteNav&&siteNav.classList.contains('is-open')&&!siteNav.contains(e.target)&&!hamburger.contains(e.target)){
-      siteNav.classList.remove('is-open');
-      hamburger.setAttribute('aria-expanded','false');
-    }
-    if(!e.target.closest('.site-nav__item--dropdown')){
-      document.querySelectorAll('.site-nav__item--dropdown.is-open').forEach(function(el){
-        el.classList.remove('is-open');
-        el.querySelector('.site-nav__dropdown-trigger').setAttribute('aria-expanded','false');
-      });
-    }
-  });
-  var here=location.pathname.split('/').pop()||'index.html';
-  document.querySelectorAll('.site-nav__link[href]').forEach(function(a){
-    var href=a.getAttribute('href')||'';
-    if(href.startsWith('http'))return;
-    var file=href.split('#')[0].split('/').pop();
-    if(file&&file===here)a.classList.add('is-active');
-  });
-})();
-</script>
+  <script src="nav.js"></script>
 </body>
 </html>

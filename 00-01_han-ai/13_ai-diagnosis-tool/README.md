@@ -1,6 +1,6 @@
 # AI活用準備度診断ツール（ざつね屋）
 
-地域企業のAI活用支援サービス（ざつね屋「地域企業の小さな業務変革屋」）の入口となる診断ツール群。
+地域企業のAI活用支援サービス（「業務改善のざつね屋」）の入口となる診断ツール群。
 本番は Netlify で配信する。当面の公開URLは `https://ai-shindan-zatuneya.netlify.app/`。
 最終URLはレンタルサーバ契約・独自ドメイン取得の時点で確定し、その際に下記「ドメイン確定時の再置換対象」を一括で差し替える。
 
@@ -12,7 +12,7 @@
 | `detail.html` | 詳細診断（23問・約7分）＋ プロンプトライブラリ／サービス提案表示 | `detail.js` + `utils.js` |
 | `request.html` | 資料請求フォーム | `request.js` + `utils.js` |
 | `estimate.html` | 見積請求フォーム | `estimate.js` + `utils.js` |
-| `prices.html` | 料金案内 | `prices.css`（専用スタイル） |
+| `prices.html` | 料金案内がHP（`https://zatuneya.com/prices.html`）へ移ったことの案内。5秒後に自動移動・noindex | なし（静的ページ） |
 | `curriculum.html` | 研修カリキュラム タイムスケジュール | なし（静的ページ） |
 | `index.html` | **リダイレクト専用スタブ**。`diagnosis-simple.html` へ即時転送 | なし |
 
@@ -38,6 +38,13 @@ TOPページ・研修時の口頭案内等で使われているため、後方�
 | `inquiry` | `request.html`（資料請求から詳細診断へ進んだ場合） | サービス提案 → 相談CTA |
 | `estimate` | `estimate.html` | 見積3パターン選択 → 見積請求 |
 | `standalone` | `detail.html` へ直接アクセス | `inquiry` と同じ挙動 |
+
+## デザイン
+
+- 見た目の正本は新HP（`zatuneya-hp` の `style.css`・`faq.html` のヘッダー／フッター・`nav.js`）。色の変数・共通部品は `nav-header-footer.css` にまとめ、ヘッダー／フッターを変えるときは全ページとHP側をそろえる。
+- 色の役割：進むボタン＝濃いティール、戻る・副ボタン＝淡いティール、オレンジはお問い合わせ専用（`.btn-contact`）。
+- `assets/trouble*.{jpg,webp}` は新HPの `assets/illust/` の写し（加工なし）。簡易診断の冒頭で使う。
+- `nav.js` は新HPの `nav.js` のメニュー部分に、Esc で閉じる処理を足したもの。
 
 ## バックエンド
 
@@ -104,7 +111,7 @@ Netlify の関数ログには、エラー発生時に `{ fn, event, code, detail
 ## 研修コース体系
 
 研修は全6コース（⑤＝AI活用ルール運用定着編／⑥＝Claude Code 特化）。
-`curriculum.html` が6コース体系の正。②〜⑤は対外価格を非公開とし、`prices.html`・`detail.html` の
+`curriculum.html` が6コース体系の正。②〜⑤は対外価格を非公開とし、HPの料金案内（`https://zatuneya.com/prices.html`）・`detail.html` の
 見積プルダウン・推薦では「要お問い合わせ」表示（見積計算には載せない）。
 
 ## ドメイン確定時の再置換対象
@@ -113,8 +120,8 @@ Netlify の関数ログには、エラー発生時に `{ fn, event, code, detail
 
 | 対象 | 箇所 |
 |---|---|
-| 各HTMLの `<link rel="canonical">` | `diagnosis-simple.html` / `detail.html` / `curriculum.html` / `prices.html` / `estimate.html` / `request.html` / `index.html` の `<head>` |
-| `sitemap.xml` | 全 `<loc>`（6件） |
+| 各HTMLの `<link rel="canonical">` | `diagnosis-simple.html` / `detail.html` / `curriculum.html` / `estimate.html` / `request.html` / `index.html` の `<head>` |
+| `sitemap.xml` | 全 `<loc>`（5件。移動の案内だけの `prices.html` は載せない） |
 | `robots.txt` | `Sitemap:` 行 |
 | `netlify/lib/save-inquiry.mjs` | `SITE_URL` のフォールバック既定値（環境変数未設定時のみ効く） |
 | 各HTMLの `<head>` 冒頭のスクリプト | GitHub Pages から Netlify 版へ移す先の URL（全 7 ファイル） |

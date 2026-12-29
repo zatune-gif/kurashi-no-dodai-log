@@ -24,7 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700&family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="nav-header-footer.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -32,7 +32,7 @@
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a href="https://zatuneya.com/" class="site-logo" aria-label="ざつね屋 トップページ"><span class="site-logo__pre">地域企業の小さな業務変革屋</span><span class="site-logo__name">ざつね屋</span></a>
+    <a href="https://zatuneya.com/" class="site-logo site-brand" aria-label="業務改善のざつね屋 トップページ"><span class="site-brand__pre">業務改善の</span><span class="site-brand__name">ざつね屋</span></a>
     <nav class="site-nav" id="site-nav" aria-label="グローバルナビゲーション">
       <ul class="site-nav__list">
         <li class="site-nav__item site-nav__item--dropdown">
@@ -42,9 +42,12 @@
           <ul class="site-nav__dropdown">
             <li><a href="https://zatuneya.com/service-management.html" class="site-nav__dropdown-link">業務の見直し支援</a></li>
             <li><a href="https://zatuneya.com/service-order.html" class="site-nav__dropdown-link">個別実装</a></li>
+            <li><a href="https://zatuneya.com/prices.html" class="site-nav__dropdown-link">料金案内</a></li>
           </ul>
         </li>
-        <li class="site-nav__item"><a href="https://zatuneya.com/works.html" class="site-nav__link">実績</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/works.html" class="site-nav__link">開発実績</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/voices.html" class="site-nav__link">お客様の声</a></li>
+        <li class="site-nav__item"><a href="https://zatuneya.com/news.html" class="site-nav__link">お知らせ</a></li>
         <li class="site-nav__item"><a href="https://zatuneya.com/profile.html" class="site-nav__link">代表について</a></li>
       </ul>
       <a href="https://zatuneya.com/contact.html" class="site-nav__cta">お問い合わせ</a>
@@ -57,24 +60,36 @@
   </div>
 </header>
 
+<main>
+
   <!-- ウェルカム画面 -->
-  <div id="screen-welcome" class="screen active page-hero hero-diagonal">
-    <img class="corner-diagonal" src="https://zatuneya.com/assets/corner-diagonal.svg" alt="" width="400" height="260" aria-hidden="true">
-    <div class="container">
-      <div class="welcome-hero">
-        <div class="welcome-icon"><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3.5"/><path d="M12 4.5v3.5"/><circle cx="12" cy="3.2" r="1.3"/><circle cx="9.3" cy="13" r="1.15"/><circle cx="14.7" cy="13" r="1.15"/><path d="M9.5 16.6h5"/><path d="M2 12.5v3"/><path d="M22 12.5v3"/></svg></div>
-        <h1>AI活用準備度診断</h1>
-        <p class="welcome-sub">12の質問に答えるだけで、あなたの会社のAI活用準備度と<br>優先すべきアクションがわかります。</p>
-        <div class="welcome-meta">
+  <div id="screen-welcome" class="screen active">
+<section class="sub-hero sub-hero--art">
+<div class="sub-hero__frame">
+<div class="sub-hero__inner">
+<nav class="breadcrumb" aria-label="パンくずリスト">
+<a href="https://zatuneya.com/">トップ</a><span class="breadcrumb-sep">›</span>
+<span>AI活用準備度診断</span>
+</nav>
+<h1 class="sub-hero__title">AI活用<wbr>準備度<wbr>診断</h1>
+<p class="sub-hero__lead welcome-sub">12の質問に答えるだけで、あなたの会社のAI活用準備度と<br>優先すべきアクションがわかります。</p>
+<span class="rule-accent" aria-hidden="true"></span>
+<div class="welcome-meta">
           <span><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 3.5h6v2.6H9z"/><path d="M8.5 10.5h7"/><path d="M8.5 14h7"/><path d="M8.5 17.5h4"/></svg>全12問</span>
           <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>約3〜5分</span>
           <span><svg viewBox="0 0 24 24"><path d="M4 12.5V5.6A1.6 1.6 0 0 1 5.6 4h6.9l7.4 7.4a1.6 1.6 0 0 1 0 2.2l-6.1 6.1a1.6 1.6 0 0 1-2.2 0L4 12.5z"/><circle cx="8.6" cy="8.6" r="1.3"/></svg>無料</span>
         </div>
-      </div>
-      <button id="btn-start" class="btn-primary btn-large">診断をはじめる</button>
-      <p class="welcome-note">※ 回答内容は診断結果の生成にのみ使用します</p>
-    </div>
-    <img class="skyline-illust" src="https://zatuneya.com/assets/skyline.svg" alt="" width="1440" height="140" aria-hidden="true">
+<button id="btn-start" class="btn-primary btn-large">診断をはじめる</button>
+<p class="welcome-note">※ 回答内容は診断結果の生成にのみ使用します</p>
+</div>
+<div class="sub-hero__art" aria-hidden="true">
+<picture>
+<source type="image/webp" srcset="assets/trouble.webp 686w, assets/trouble-2x.webp 1372w" sizes="(max-width: 960px) min(100vw - 36px, 420px), 500px">
+<img src="assets/trouble.jpg" srcset="assets/trouble.jpg 686w, assets/trouble-2x.jpg 1372w" sizes="(max-width: 960px) min(100vw - 36px, 420px), 500px" alt="" width="686" height="536" decoding="async" fetchpriority="high">
+</picture>
+</div>
+</div>
+</section>
   </div>
 
   <!-- クイズ画面 -->
@@ -88,7 +103,7 @@
         <div class="progress-bar" id="progress-bar"></div>
       </div>
       <div class="question-card">
-        <p class="question-text" id="question-text"></p>
+        <h1 class="question-text" id="question-text"></h1>
         <div class="options" id="options"></div>
       </div>
       <div class="quiz-nav">
@@ -103,7 +118,7 @@
     <div class="container">
       <div class="loading-wrap">
         <div class="spinner"></div>
-        <p class="loading-title">診断結果を生成中...</p>
+        <h1 class="loading-title">診断結果を生成中...</h1>
         <p class="loading-sub">AIがあなたの回答を分析しています</p>
       </div>
     </div>
@@ -115,7 +130,7 @@
 
       <!-- 最終ゴール -->
       <div class="final-goal-box">
-        <div class="final-goal-label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1"/></svg>目指すゴール</div>
+        <h1 class="final-goal-label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="12" cy="12" r="1"/></svg>目指すゴール</h1>
         <p class="final-goal-text">AIと仕組みが回り、社員が本来の仕事に集中できる会社</p>
         <p class="final-goal-sub">定型作業はAIが担い、人は判断・関係・創造に時間を使える状態</p>
       </div>
@@ -201,25 +216,28 @@
           <a href="./estimate.html" class="btn-primary"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8 7.5h8"/><path d="M8.5 12h1"/><path d="M11.5 12h1"/><path d="M14.5 12h1"/><path d="M8.5 15.5h1"/><path d="M11.5 15.5h4"/></svg>見積請求</a>
         </div>
         <p class="cta-note">どちらも詳細診断から始まります・返信2営業日以内</p>
-        <a href="./prices.html" class="cta-prices-link">料金の詳細を確認する →</a>
+        <a href="https://zatuneya.com/prices.html" class="cta-prices-link">料金の詳細を確認する →</a>
       </div>
 
       <button id="btn-retry" class="btn-secondary btn-retry">もう一度診断する</button>
     </div>
   </div>
 
+</main>
+
 <footer class="site-footer">
   <div class="site-footer__inner">
     <div class="site-footer__brand">
-      <a href="https://zatuneya.com/" class="site-footer__logo" aria-label="ざつね屋 トップページ">ざつね屋</a>
+      <a href="https://zatuneya.com/" class="site-footer__logo"><span>業務改善の</span><span class="site-footer__logo-name">ざつね屋</span></a>
       <p class="site-footer__tagline">地域企業の小さな業務変革を、広島県府中市から。</p>
     </div>
-    <nav class="site-footer__sitemap" aria-label="フッターサイトマップ">
+    <nav class="site-footer__sitemap" aria-label="サイトマップ">
       <div class="site-footer__col">
         <span class="site-footer__col-title">サービス</span>
         <ul>
           <li><a href="https://zatuneya.com/service-management.html">業務の見直し支援</a></li>
           <li><a href="https://zatuneya.com/service-order.html">個別実装</a></li>
+          <li><a href="https://zatuneya.com/prices.html">料金案内</a></li>
         </ul>
       </div>
       <div class="site-footer__col">
@@ -232,6 +250,8 @@
         <span class="site-footer__col-title">ざつね屋について</span>
         <ul>
           <li><a href="https://zatuneya.com/works.html">開発実績</a></li>
+          <li><a href="https://zatuneya.com/voices.html">お客様の声</a></li>
+          <li><a href="https://zatuneya.com/news.html">お知らせ</a></li>
           <li><a href="https://zatuneya.com/profile.html">代表について</a></li>
           <li><a href="https://zatuneya.com/faq.html">よくある質問</a></li>
           <li><a href="https://zatuneya.com/contact.html">相談・お見積もり</a></li>
@@ -251,54 +271,6 @@
 
   <script src="utils.js"></script>
   <script src="diagnosis-simple.js"></script>
-  <script>
-/* ざつね屋 グローバルナビ制御 */
-(function(){
-  'use strict';
-  var hamburger=document.getElementById('nav-hamburger');
-  var siteNav=document.getElementById('site-nav');
-  if(hamburger&&siteNav){
-    hamburger.addEventListener('click',function(){
-      var isOpen=hamburger.getAttribute('aria-expanded')==='true';
-      hamburger.setAttribute('aria-expanded',String(!isOpen));
-      siteNav.classList.toggle('is-open',!isOpen);
-    });
-  }
-  document.querySelectorAll('.site-nav__dropdown-trigger').forEach(function(trigger){
-    trigger.addEventListener('click',function(e){
-      e.stopPropagation();
-      var isOpen=trigger.getAttribute('aria-expanded')==='true';
-      document.querySelectorAll('.site-nav__item--dropdown.is-open').forEach(function(el){
-        el.classList.remove('is-open');
-        el.querySelector('.site-nav__dropdown-trigger').setAttribute('aria-expanded','false');
-      });
-      if(!isOpen){
-        trigger.setAttribute('aria-expanded','true');
-        var parent=trigger.closest('.site-nav__item--dropdown');
-        if(parent)parent.classList.add('is-open');
-      }
-    });
-  });
-  document.addEventListener('click',function(e){
-    if(hamburger&&siteNav&&siteNav.classList.contains('is-open')&&!siteNav.contains(e.target)&&!hamburger.contains(e.target)){
-      siteNav.classList.remove('is-open');
-      hamburger.setAttribute('aria-expanded','false');
-    }
-    if(!e.target.closest('.site-nav__item--dropdown')){
-      document.querySelectorAll('.site-nav__item--dropdown.is-open').forEach(function(el){
-        el.classList.remove('is-open');
-        el.querySelector('.site-nav__dropdown-trigger').setAttribute('aria-expanded','false');
-      });
-    }
-  });
-  var here=location.pathname.split('/').pop()||'index.html';
-  document.querySelectorAll('.site-nav__link[href]').forEach(function(a){
-    var href=a.getAttribute('href')||'';
-    if(href.startsWith('http'))return;
-    var file=href.split('#')[0].split('/').pop();
-    if(file&&file===here)a.classList.add('is-active');
-  });
-})();
-</script>
+  <script src="nav.js"></script>
 </body>
 </html>
